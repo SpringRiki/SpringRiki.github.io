@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+</head>
+<body>
+<div align="center">
+<form action="神秘.html">
+    <table border="10">
+        <tr>
+            <th colspan="2">用户注册</th>
+        </tr>
+        <tr>
+            <td>姓名：</td>
+            <td><input type="text" name="name"></td>
+        </tr>
+        <tr>
+            <td>性别：</td>
+            <td><label><input type="radio" name="sex" value="man" checked>男</label>
+                <label><input type="radio" name="sex" value="woman" >女</label></td>
+        </tr>
+        <tr>
+            <td>密码：</td>
+            <td><input type="password" name="pwd"></td>
+        </tr>
+        <tr>
+            <td>确认密码：</td>
+            <td><input type="password" name="repwd"></td>
+        </tr>
+        <tr>
+            <td>爱好：</td>
+            <td><label ><input type="checkbox" name="favor" value="JSP">JSP</label>
+                <label ><input type="checkbox" name="favor" value="basketball">篮球</label>
+                <label ><input type="checkbox" name="favor" value="calligraphy">书法</label>
+                <label ><input type="checkbox" name="favor" value="English">英语</label>
+                <label ><input type="checkbox" name="favor" value="piano">钢琴</label>
+                <label ><input type="checkbox" name="favor" value="Naruto">火影</label>
+            </td>
+        </tr>
+        <tr>
+            <td>籍贯：</td>
+            <td>
+                <select name="province">
+                    <option value="default">请选择省</option>
+                    <option value="HeBei">河北省</option>
+                    <option value="HeNan">河南省</option>
+                    <option value="ShanDong">山东省</option>
+                    <option value="ShanXi">山西省</option>
+                </select>
+                <select name="city">
+                    <option value="default">请选择市</option>
+                    <option value="Hengshui">衡水市</option>
+                    <option value="Shijiazhuang">石家庄市</option>
+                    <option value="Luoyang">洛阳市</option>
+                    <option value="Qingdao">青岛市</option>
+                    <option value="Jinzhong">晋中市</option>
+                </select>
+                <select name="district">
+                    <option value="default">请选择区/县</option>
+
+                    <option value="Taocheng">桃城区</option>
+                    <option value="Jizhou">冀州区</option>
+                    <option value="Jingxian">景县</option>
+                    <option value="Fucheng">阜城县</option>
+                    <option value="Gucheng">故城县</option>
+                    <option value="Wuyi">武邑县</option>
+                    <option value="Shenzhou">深州市</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>常用邮箱</td>
+            <td>
+                <input type="text" name="E-mail">
+            </td>
+        </tr>
+        <tr>
+            <td>个人介绍（200字左右）</td>
+            <td><input type="text" name="self-introduce"></td>
+
+        </tr>
+        <tr>
+            <td colspan="2" align="center">
+                <input type="submit" value="神秘提交">
+                <input type="reset" value="重置">
+            </td>
+        </tr>
+    </table>
+
+</form>
+</div>
+</body>
+</html>
